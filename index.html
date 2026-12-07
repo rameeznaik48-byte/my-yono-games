@@ -4,8 +4,31 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#087443">
-<title>My Yono Games</title>
-<meta name="description" content="Explore games and apps on My Yono Games.">
+
+<title>Yono Games – All Yono Games List | My Yono Games</title>
+<meta name="description" content="Explore the Yono Games list on My Yono Games. Find new Yono Game updates, New Diwa Game information, game details and available links.">
+<meta name="keywords" content="yono games, new yono game, new diwa game, all yono games, all yono games list, all yono games download link, sabh yono game">
+<meta name="robots" content="index, follow">
+<meta name="author" content="My Yono Games">
+<link rel="canonical" href="https://rameeznaik48-byte.github.io/my-yono-games/">
+
+<meta property="og:title" content="My Yono Games – All Yono Games List">
+<meta property="og:description" content="Explore Yono Games, new game information and available links.">
+<meta property="og:url" content="https://rameeznaik48-byte.github.io/my-yono-games/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="My Yono Games">
+<meta name="twitter:description" content="Explore Yono Games and new game updates.">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"My Yono Games",
+  "url":"https://rameeznaik48-byte.github.io/my-yono-games/",
+  "description":"Yono Games list, game information and updates."
+}
+</script>
 
 <style>
 :root{
@@ -227,13 +250,17 @@ footer p{color:#d1e7d5;font-size:13px;margin-top:5px}
 
 <section class="hero">
  <h1>All <span>Yono Games</span> List</h1>
- <p>Explore games and apps in one place. Find game information and available links easily.</p>
+ <p>Explore the Yono Games list, discover new Yono Game updates and find information about New Diwa Game and other listed games.</p>
  <a href="#games" class="hero-btn">Browse All Games ↓</a>
 </section>
 
 <main class="container" id="games">
- <h2 class="section-title">Yono All Games List</h2>
- <p class="section-desc">Explore available games below. Check each game's official terms and conditions before downloading or registering.</p>
+ <h2 class="section-title">All Yono Games List</h2>
+ <p class="section-desc">
+  Welcome to My Yono Games. Browse our game information directory,
+  search for listed games and check available links. Game availability
+  and terms can change, so always verify details with the official provider.
+ </p>
 
  <div class="search-box">
   <input type="search" id="searchInput" placeholder="🔍 Search games..." aria-label="Search games">
@@ -250,27 +277,41 @@ footer p{color:#d1e7d5;font-size:13px;margin-top:5px}
  <div class="empty" id="emptyMessage">No games found.</div>
 
  <section class="telegram" id="contact">
-  <h2>Join Our Telegram Channel</h2>
-  <p>Get updates about games, apps and new links.</p>
-  <a class="green-btn" href="https://t.me/rameeznaikontop" target="_blank" rel="noopener">➤ Join Telegram Channel</a>
+  <h2>My Yono Games Updates</h2>
+  <p>Visit our Telegram channel for website and listing updates.</p>
+  <a class="green-btn" href="https://t.me/rameeznaikontop" target="_blank" rel="noopener">➤ Visit Telegram Channel</a>
  </section>
 </main>
 
 <section class="container info-section" id="about">
  <h2 class="section-title">About My Yono Games</h2>
- <p class="section-desc">My Yono Games is an independent gaming and app information website. Browse listed games and access their provided links.</p>
+ <p class="section-desc">
+  My Yono Games is an independent information website covering Yono Games,
+  new Yono Game updates, New Diwa Game information and game listings.
+  Our aim is to organise available game information in one place.
+ </p>
+ <h2 class="section-title">Yono Games Information</h2>
+ <p class="section-desc">
+  Visitors can explore the all Yono games list, search for game names
+  and check whether information or links are available. This website
+  does not operate or own the third-party games listed here.
+ </p>
 </section>
 
 <section class="container info-section" id="disclaimer">
  <h2 class="section-title">Disclaimer</h2>
  <p class="section-desc">
- My Yono Games is an independent information website and is not affiliated with listed game operators unless expressly stated. Game availability, offers and terms may change. Always check official websites and applicable local laws. Real-money gaming involves financial risk. Only eligible adults should participate where legally permitted.
+  My Yono Games is an independent information website and is not affiliated
+  with listed game operators unless expressly stated. Game availability,
+  offers and terms may change. Always check official websites and applicable
+  local laws. Real-money gaming involves financial risk. Only eligible adults
+  should participate where legally permitted.
  </p>
 </section>
 
 <footer>
  <h2>My Yono Games</h2>
- <p>Explore Games and Apps</p>
+ <p>Yono Games List | New Yono Game Information | Game Updates</p>
  <p>© 2026 My Yono Games. All rights reserved.</p>
 </footer>
 
@@ -280,16 +321,16 @@ const games = [
   name:"Dhan Game",
   logo:"DHAN",
   category:"Casino",
-  bonus:"Check official offer",
-  details:"Check official game terms",
-  link:"https://www.dhangmaegame.com/?code=47T85N5B1AU&t=1794756436"
+  bonus:"Check official information",
+  details:"Review official terms and eligibility",
+  link:""
  },
  {
   name:"123 Rummy",
   logo:"123",
   category:"Rummy",
   bonus:"Coming Soon",
-  details:"Link will be updated soon",
+  details:"Information will be updated",
   link:""
  }
 ];
@@ -327,10 +368,10 @@ function renderGames(){
 
   const bonus=document.createElement("p");
   bonus.className="bonus";
-  bonus.textContent="🎁 "+game.bonus;
+  bonus.textContent="ℹ "+game.bonus;
 
   const details=document.createElement("p");
-  details.textContent="ℹ "+game.details;
+  details.textContent=game.details;
 
   info.append(heading,bonus,details);
 
@@ -341,7 +382,7 @@ function renderGames(){
    link.href=game.link;
    link.target="_blank";
    link.rel="noopener noreferrer";
-   link.textContent="Open Game";
+   link.textContent="View Information";
   }else{
    link.href="#";
    link.classList.add("disabled");
